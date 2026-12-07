@@ -1,0 +1,6 @@
+{
+  "name": "Analizador de Vocales mediante Formantes F1 y F2",
+  "description": "Aplicación de análisis acústico y reconocimiento de vocales del español (A, E, I, O, U) mediante extracción real de formantes F1 y F2 con el algoritmo Burg.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
